@@ -22,6 +22,7 @@ This project is structured as follow:
 - `figures/`: contains figures
 - `outputs/`: contains R results
 - `make.R`: main script to orchestrate analyses
+- `.gitignore`: files to ignore in commits
 
 
 ## Installation
